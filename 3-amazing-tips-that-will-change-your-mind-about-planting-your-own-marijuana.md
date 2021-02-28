@@ -1,6 +1,6 @@
 Many claims have been made about the planting of marijuana over the years. Some might be true and others might not be true. Marijuana has certain compounds that have been proven to help cure or stop the reproduction of cancer cells. Marijuana also has compounds that have been proven to help reduce chronic pain. All these are facts that not everyone knows about. Basically, if you visit the website of [marijuana seeds usa](https://www.seedsupreme.com/autoflowering-seeds.html), you will get more facts and afterwards you will be enlightened and even develop an interest in planting marijuana in your own home. More and people have seen the need to plant marijuana and right now, they are enjoying the benefits. If you aren’t sure about planting marijuana in your home, then you need to look at the following tips; 
 
-1. You can specialize 
+1.You can specialize 
 Planting of marijuana is something you need to pay attention to.  Marijuana is a plant just like any other plant. This simply means that with the right advise from [cannabis seeds](https://en.wikipedia.org/wiki/Cannabis) usa, you will be able to have a good harvest with every season. All in all, you need to understand that planting marijuana in your own home compound gives you the room and ability to specialize in a particular type of marijuana seed. You can specialize in the production of a certain strain of the plant. You need to understand that these strains are different and they are planted for different reasons. 
 
 2.Come up with something new 
